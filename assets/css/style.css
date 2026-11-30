@@ -47,7 +47,7 @@ a:hover, a:focus { text-decoration: underline; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 22px; padding-bottom: 22px; }
 .brand { display: flex; align-items: center; gap: 14px; color: var(--accent); }
 .brand:hover { text-decoration: none; }
-.brand img { width: 64px; height: auto; }
+.brand img { width: 72px; height: auto; }
 .brand span { white-space: nowrap; font-size: 34px; font-weight: 700; text-transform: uppercase; line-height: 1.05; letter-spacing: .02em; }
 
 /* Navigation */
@@ -226,3 +226,9 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--pink); bord
 .class-card .card-foot { min-height: 38px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
 .button-sm { padding: 6px 18px; font-size: 15px; margin: 0; }
 .price-list .button-sm, .content p .button-sm { margin-left: 4px; vertical-align: middle; }
+
+/* 2026: two-column class cards, "Dates TBD" tag, class lists */
+.class-cards.cols-2 { grid-template-columns: repeat(2, 1fr); max-width: 900px; margin-left: auto; margin-right: auto; }
+@media (max-width: 640px) { .class-cards.cols-2 { grid-template-columns: 1fr; } }
+.tag { display: inline-block; font-size: 14px; padding: 2px 10px; border-radius: 999px; background: var(--pink-light); color: var(--text); }
+.class-list li { margin: 0 0 10px; }
